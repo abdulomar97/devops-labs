@@ -70,5 +70,3 @@ During deployment, I encountered an SSH hostname resolution error caused by an i
 ## Project Evidence
 Screenshots demonstrating the successful deployment can be found in the [screenshots folder](screenshots/).
 
-## Project Evidence
-
